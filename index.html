@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Forms Hub</title>
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: #020617;
+      font-family: Arial, sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    /* Top Bar */
+    .top-btn {
+      margin-top: 30px;
+      background: #0f172a;
+      color: white;
+      padding: 12px 28px;
+      border-radius: 12px;
+      text-decoration: none;
+      font-size: 16px;
+      transition: background 0.2s, transform 0.2s;
+    }
+
+    .top-btn:hover {
+      background: #1e293b;
+      transform: scale(1.05);
+    }
+
+    /* Center Buttons */
+    .container {
+      flex: 1;
+      display: flex;
+      gap: 40px;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .btn {
+      width: 320px;
+      height: 170px;
+      background: linear-gradient(135deg, #1e293b, #0f172a);
+      color: white;
+      font-size: 24px;
+      font-weight: bold;
+      border-radius: 22px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-decoration: none;
+      text-align: center;
+      padding: 20px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+      transition: transform 0.25s, box-shadow 0.25s;
+    }
+
+    .btn:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 18px 40px rgba(0,0,0,0.8);
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <a 
+    href="https://revisionsite.netlify.app"
+    class="top-btn"
+  >
+    ← Return to Website
+  </a>
+
+  <div class="container">
+
+    <a 
+      href="https://docs.google.com/forms/d/e/1FAIpQLSegMYIFSSR8gWBcT9BmKwrfh9yvIakH5hqJUXya6ZwDfj8Xjg/viewform?usp=header"
+      class="btn"
+      target="_blank"
+    >
+      Removals
+    </a>
+
+    <a 
+      href="https://docs.google.com/forms/d/e/1FAIpQLSf31jc7G6D190A5epsvrk9_SzeJDvNlWJAKC91kNuIJbswH4A/viewform?usp=publish-editor"
+      class="btn"
+      target="_blank"
+    >
+      Requests (Completely Free)
+    </a>
+
+  </div>
+
+</body>
+</html>
